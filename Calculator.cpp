@@ -21,6 +21,8 @@ int main() {
 		cout << "num1: ";
 		cin >> num1;
 
+		//test merge
+
 		cout << "num2: ";
 		cin >> num2;
 		cout << endl;
