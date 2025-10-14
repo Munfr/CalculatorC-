@@ -14,6 +14,8 @@ void menu() {
 int main() {
 	bool running = true;
 
+	//master veja
+
 	while (running) {
 		int num1, num2;
 		int option;
