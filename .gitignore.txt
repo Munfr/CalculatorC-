@@ -1,0 +1,6 @@
+
+*.user
+*.suo
+*.vcxproj.user
+*.log
+.vscode/
