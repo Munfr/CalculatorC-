@@ -25,6 +25,8 @@ int main() {
 
 		//test merge
 
+		//sprememba v novaVeja2
+
 		cout << "num2: ";
 		cin >> num2;
 		cout << endl;
