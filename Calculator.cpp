@@ -14,7 +14,7 @@ void menu() {
 int main() {
 	bool running = true;
 
-	//master veja
+	//Poprava konflikta
 
 	while (running) {
 		int num1, num2;
