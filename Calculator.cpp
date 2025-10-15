@@ -17,6 +17,7 @@ int main() {
 	//Poprava konflikta
 
 	while (running) {
+		//testni komentar za pull request
 		int num1, num2;
 		int option;
 		cout << "CALCULATOR\n";
