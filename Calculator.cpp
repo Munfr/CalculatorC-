@@ -35,6 +35,8 @@ int main() {
 		cin >> num2;
 		cout << endl;
 
+		//cherry picking test
+
 		menu();
 		cout << "\nchoose operation(1-5): ";
 		cin >> option;
