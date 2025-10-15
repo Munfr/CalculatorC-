@@ -37,6 +37,8 @@ int main() {
 
 		//comment1
 
+		//comment2
+
 		//sprememba v Master veji
 		switch (option) {
 		case 1:
