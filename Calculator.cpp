@@ -12,6 +12,10 @@ void menu() {
 }
 
 int main() {
+	//interaktivni rebase test1
+	//interaktivni rebase test2
+	//interaktivni rebase test3
+
 	bool running = true;
 
 	//Poprava konflikta
